@@ -1,0 +1,47 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Shop (my store)",
+      "type": "dart",
+      "request": "launch",
+      "program": "lib/main.dart",
+      "flutterMode": "debug",
+      "toolArgs": [
+        "--dart-define-from-file=env/store.json"
+      ]
+    },
+    {
+      "name": "Chrome: Shop (my store)",
+      "type": "dart",
+      "request": "launch",
+      "program": "lib/main.dart",
+      "flutterMode": "debug",
+      "deviceId": "chrome",
+      "args": [
+        "--web-port",
+        "5000"
+      ],
+      "toolArgs": [
+        "--dart-define-from-file=env/store.json"
+      ]
+    },
+    {
+      "name": "Shop (my store, profile)",
+      "type": "dart",
+      "request": "launch",
+      "program": "lib/main.dart",
+      "flutterMode": "profile",
+      "toolArgs": [
+        "--dart-define-from-file=env/store.json"
+      ]
+    },
+    {
+      "name": "Smoke test API (my store)",
+      "type": "dart",
+      "request": "launch",
+      "program": "tool/smoke.dart",
+      "console": "debugConsole"
+    }
+  ]
+}

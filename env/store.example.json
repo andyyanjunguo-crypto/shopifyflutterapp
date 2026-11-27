@@ -1,0 +1,5 @@
+{
+  "SHOPIFY_STORE_DOMAIN": "your-store.myshopify.com",
+  "SHOPIFY_STOREFRONT_TOKEN": "your_storefront_public_access_token",
+  "SHOPIFY_API_VERSION": "2026-10"
+}
